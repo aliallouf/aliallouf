@@ -10,7 +10,7 @@ My dual-degree MSc combines Data Science and Network Intelligence at Télécom S
 
 From March to August 2026, I was a research intern in digital twins modeling at the SAMOVAR lab, Télécom SudParis.
 
-I'm interested in wireless communications, multiple access protocols, computer networks, the Internet of Things, digital twins, and applied machine and deep learning. I'm looking for PhD positions and engineering roles in France.
+I'm interested in wireless communications, multiple access protocols, computer networks, the Internet of Things, digital twins, and applied machine and deep learning.
 
 ## Selected projects
 
